@@ -1,15 +1,9 @@
-Link Opportunities finds places where one page could naturally link to another.
+Link Opportunities helps you find useful places to add internal links between existing pages.
 
-It compares your scanned content, existing links, anchor text, and page relationships, then creates suggestions for review.
+The plugin analyzes scanned content, current links, anchor text, and page relationships to suggest possible connections.
 
-Each opportunity can include:
+For each suggestion, you can review the source page, destination page, proposed anchor text, and surrounding content before making any change.
 
-source page
-destination page
-suggested anchor
-surrounding text
-confidence or relevance signals
+The plugin rechecks the content before insertion so it does not apply a suggestion to stale or changed text.
 
-Before inserting a link, the plugin checks the current content again so it does not blindly edit stale or changed text.
-
-You stay in control: review the suggestion, preview it, then insert only the links that actually make sense.
+The goal is simple: find sensible internal links, review them, and only insert the ones that actually help the reader.
